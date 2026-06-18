@@ -1,0 +1,15 @@
+sorting tasks by day( default today)
+
+
+profile editing.
+ 
+also add delete company
+
+
+fix the pie charts.
+
+should show company name  on the navbar inplace of workstride -task management software for all users of company.
+
+
+
+for tomorrow 

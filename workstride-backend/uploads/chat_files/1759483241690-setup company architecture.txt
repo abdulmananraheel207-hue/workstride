@@ -1,0 +1,4 @@
+setup company architecture
+create an account for company (admin)
+admin can create user accounts
+watch videos to setup phpMyAdmin and sql database on xampp.

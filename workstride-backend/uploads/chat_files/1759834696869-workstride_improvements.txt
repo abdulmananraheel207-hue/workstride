@@ -1,0 +1,9 @@
+sorting tasks by day( default today)
+showing assigned tasks to assigned person.
+tasks should be in tabular form, board view
+profile editing. also add delete company
+announcements
+should show company name somewhere on screen for all users of company.
+add collapse/expand functionality in sidebar
+
+otp form didn't cam when registering 
